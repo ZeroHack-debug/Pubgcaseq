@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>PUBG Case Opener — 50 кейсов</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>PUBG Cases — StandWin</h1>
+  <div>Баланс: <span id="balance">3500</span> UC</div>
+</header>
+
+<nav>
+  <button onclick="showPage('cases')">Кейсы</button>
+  <button onclick="showPage('inventory')">Инвентарь</button>
+</nav>
+
+<section id="cases" class="page active">
+  <h2>Кейсы</h2>
+  <div id="casesGrid" class="cases-grid"></div>
+  <div id="win"></div>
+</section>
+
+<section id="inventory" class="page">
+  <h2>Инвентарь</h2>
+  <div id="invList"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
